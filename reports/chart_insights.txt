@@ -1,0 +1,4 @@
+Bar chart: Finance has the highest average salary.
+Histogram: Salaries range from INR 30000 to INR 90000.
+Scatter: Employee ID 5 has the highest salary.
+Line chart: The median salary after cleaning is INR 64000.
