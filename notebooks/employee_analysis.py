@@ -125,7 +125,11 @@ print(
 # In[ ]:
 
 
-get_ipython().run_line_magic('timeit', 'clean["salary"].mean()')
+from timeit import timeit
+
+elapsed = timeit(lambda: clean["salary"].mean(), number=1000)
+
+print("Average execution time:", elapsed / 1000, "seconds")
 
 
 # ## 5. Data Visualization and Findings
